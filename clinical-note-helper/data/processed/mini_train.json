@@ -1,0 +1,22 @@
+[
+  {
+    "task": "abbr",
+    "input": "Expand 'BD' in: 'T. Metformin 500 mg BD after meals.'",
+    "output": "twice daily"
+  },
+  {
+    "task": "abbr",
+    "input": "Expand 'c/o' in: 'Admitted c/o fever for 3 days.'",
+    "output": "complaining of"
+  },
+  {
+    "task": "discharge",
+    "input": "Simplify in English & Bengali (keep exact dose & warning): 'T. Metformin 500 mg BD after meals. Return immediately if fever > 102°F.'",
+    "output": "EN: Take Tablet Metformin 500 mg twice daily after meals. Return immediately if fever goes above 102°F.\nBN: খাবার পর দিনে ২ বার Metformin 500 mg ট্যাবলেট খান। জ্বর ১০২°F-এর বেশি হলে দেরি না করে দ্রুত হাসপাতালে আসুন।"
+  },
+  {
+    "task": "discharge",
+    "input": "Simplify in English & Bengali (keep exact dose & warning): 'T. Atorvastatin 10 mg HS daily. Seek urgent care for chest pain.'",
+    "output": "EN: Take Tablet Atorvastatin 10 mg once at bedtime daily. Seek urgent care for chest pain.\nBN: রোজ রাতে ঘুমানোর আগে ১ বার Atorvastatin 10 mg ট্যাবলেট খান। বুকে ব্যথা হলে দ্রুত চিকিৎসা নিন।"
+  }
+]

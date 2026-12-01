@@ -1,0 +1,702 @@
+[
+  {
+    "id": "SH-001",
+    "abbreviation": "OD",
+    "context": "T. Pantoprazole 40 mg OD before breakfast.",
+    "expected": "once daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-002",
+    "abbreviation": "OD",
+    "context": "Discharge summary: T. Pantoprazole 40 mg OD before breakfast.",
+    "expected": "once daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-003",
+    "abbreviation": "OD",
+    "context": "t. pantoprazole 40 mg od before breakfast.",
+    "expected": "once daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-004",
+    "abbreviation": "OD",
+    "context": "Note — T. Pantoprazole 40 mg OD before breakfast.",
+    "expected": "once daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-005",
+    "abbreviation": "OD",
+    "context": "Clinical advice: T. Pantoprazole 40 mg OD before breakfast.",
+    "expected": "once daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-006",
+    "abbreviation": "BD",
+    "context": "T. Metformin 500 mg BD after meals.",
+    "expected": "twice daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-007",
+    "abbreviation": "BD",
+    "context": "Discharge summary: T. Metformin 500 mg BD after meals.",
+    "expected": "twice daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-008",
+    "abbreviation": "BD",
+    "context": "t. metformin 500 mg bd after meals.",
+    "expected": "twice daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-009",
+    "abbreviation": "BD",
+    "context": "Note — T. Metformin 500 mg BD after meals.",
+    "expected": "twice daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-010",
+    "abbreviation": "BD",
+    "context": "Clinical advice: T. Metformin 500 mg BD after meals.",
+    "expected": "twice daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-011",
+    "abbreviation": "TDS",
+    "context": "Cap. Amoxicillin 500 mg TDS for 5 days.",
+    "expected": "three times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-012",
+    "abbreviation": "TDS",
+    "context": "Discharge summary: Cap. Amoxicillin 500 mg TDS for 5 days.",
+    "expected": "three times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-013",
+    "abbreviation": "TDS",
+    "context": "cap. amoxicillin 500 mg tds for 5 days.",
+    "expected": "three times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-014",
+    "abbreviation": "TDS",
+    "context": "Note — Cap. Amoxicillin 500 mg TDS for 5 days.",
+    "expected": "three times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-015",
+    "abbreviation": "TDS",
+    "context": "Clinical advice: Cap. Amoxicillin 500 mg TDS for 5 days.",
+    "expected": "three times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-016",
+    "abbreviation": "QID",
+    "context": "Eye drops QID as advised.",
+    "expected": "four times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-017",
+    "abbreviation": "QID",
+    "context": "Discharge summary: Eye drops QID as advised.",
+    "expected": "four times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-018",
+    "abbreviation": "QID",
+    "context": "eye drops qid as advised.",
+    "expected": "four times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-019",
+    "abbreviation": "QID",
+    "context": "Note — Eye drops QID as advised.",
+    "expected": "four times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-020",
+    "abbreviation": "QID",
+    "context": "Clinical advice: Eye drops QID as advised.",
+    "expected": "four times daily",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-021",
+    "abbreviation": "HS",
+    "context": "T. Atorvastatin 10 mg HS at night.",
+    "expected": "at bedtime",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-022",
+    "abbreviation": "HS",
+    "context": "Discharge summary: T. Atorvastatin 10 mg HS at night.",
+    "expected": "at bedtime",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-023",
+    "abbreviation": "HS",
+    "context": "t. atorvastatin 10 mg hs at night.",
+    "expected": "at bedtime",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-024",
+    "abbreviation": "HS",
+    "context": "Note — T. Atorvastatin 10 mg HS at night.",
+    "expected": "at bedtime",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-025",
+    "abbreviation": "HS",
+    "context": "Clinical advice: T. Atorvastatin 10 mg HS at night.",
+    "expected": "at bedtime",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-026",
+    "abbreviation": "SOS",
+    "context": "T. Paracetamol 650 mg SOS for fever.",
+    "expected": "as needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-027",
+    "abbreviation": "SOS",
+    "context": "Discharge summary: T. Paracetamol 650 mg SOS for fever.",
+    "expected": "as needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-028",
+    "abbreviation": "SOS",
+    "context": "t. paracetamol 650 mg sos for fever.",
+    "expected": "as needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-029",
+    "abbreviation": "SOS",
+    "context": "Note — T. Paracetamol 650 mg SOS for fever.",
+    "expected": "as needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-030",
+    "abbreviation": "SOS",
+    "context": "Clinical advice: T. Paracetamol 650 mg SOS for fever.",
+    "expected": "as needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-031",
+    "abbreviation": "PRN",
+    "context": "Nebulization PRN if wheezing occurs.",
+    "expected": "whenever needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-032",
+    "abbreviation": "PRN",
+    "context": "Discharge summary: Nebulization PRN if wheezing occurs.",
+    "expected": "whenever needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-033",
+    "abbreviation": "PRN",
+    "context": "nebulization prn if wheezing occurs.",
+    "expected": "whenever needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-034",
+    "abbreviation": "PRN",
+    "context": "Note — Nebulization PRN if wheezing occurs.",
+    "expected": "whenever needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-035",
+    "abbreviation": "PRN",
+    "context": "Clinical advice: Nebulization PRN if wheezing occurs.",
+    "expected": "whenever needed",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-036",
+    "abbreviation": "c/o",
+    "context": "Admitted c/o fever and cough for 3 days.",
+    "expected": "complaining of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-037",
+    "abbreviation": "c/o",
+    "context": "Discharge summary: Admitted c/o fever and cough for 3 days.",
+    "expected": "complaining of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-038",
+    "abbreviation": "c/o",
+    "context": "admitted c/o fever and cough for 3 days.",
+    "expected": "complaining of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-039",
+    "abbreviation": "c/o",
+    "context": "Note — Admitted c/o fever and cough for 3 days.",
+    "expected": "complaining of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-040",
+    "abbreviation": "c/o",
+    "context": "Clinical advice: Admitted c/o fever and cough for 3 days.",
+    "expected": "complaining of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-041",
+    "abbreviation": "h/o",
+    "context": "Known h/o diabetes for 5 years.",
+    "expected": "history of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-042",
+    "abbreviation": "h/o",
+    "context": "Discharge summary: Known h/o diabetes for 5 years.",
+    "expected": "history of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-043",
+    "abbreviation": "h/o",
+    "context": "known h/o diabetes for 5 years.",
+    "expected": "history of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-044",
+    "abbreviation": "h/o",
+    "context": "Note — Known h/o diabetes for 5 years.",
+    "expected": "history of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-045",
+    "abbreviation": "h/o",
+    "context": "Clinical advice: Known h/o diabetes for 5 years.",
+    "expected": "history of",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-046",
+    "abbreviation": "r/v",
+    "context": "Discharge advised; r/v in OPD after 7 days.",
+    "expected": "review / follow-up",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-047",
+    "abbreviation": "r/v",
+    "context": "Discharge summary: Discharge advised; r/v in OPD after 7 days.",
+    "expected": "review / follow-up",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-048",
+    "abbreviation": "r/v",
+    "context": "discharge advised; r/v in opd after 7 days.",
+    "expected": "review / follow-up",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-049",
+    "abbreviation": "r/v",
+    "context": "Note — Discharge advised; r/v in OPD after 7 days.",
+    "expected": "review / follow-up",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-050",
+    "abbreviation": "r/v",
+    "context": "Clinical advice: Discharge advised; r/v in OPD after 7 days.",
+    "expected": "review / follow-up",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-051",
+    "abbreviation": "T.",
+    "context": "T. Azithromycin 500 mg OD x 3 days.",
+    "expected": "tablet",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-052",
+    "abbreviation": "T.",
+    "context": "Discharge summary: T. Azithromycin 500 mg OD x 3 days.",
+    "expected": "tablet",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-053",
+    "abbreviation": "T.",
+    "context": "t. azithromycin 500 mg od x 3 days.",
+    "expected": "tablet",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-054",
+    "abbreviation": "T.",
+    "context": "Note — T. Azithromycin 500 mg OD x 3 days.",
+    "expected": "tablet",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-055",
+    "abbreviation": "T.",
+    "context": "Clinical advice: T. Azithromycin 500 mg OD x 3 days.",
+    "expected": "tablet",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-056",
+    "abbreviation": "Cap.",
+    "context": "Cap. Omeprazole 20 mg OD before breakfast.",
+    "expected": "capsule",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-057",
+    "abbreviation": "Cap.",
+    "context": "Discharge summary: Cap. Omeprazole 20 mg OD before breakfast.",
+    "expected": "capsule",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-058",
+    "abbreviation": "Cap.",
+    "context": "cap. omeprazole 20 mg od before breakfast.",
+    "expected": "capsule",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-059",
+    "abbreviation": "Cap.",
+    "context": "Note — Cap. Omeprazole 20 mg OD before breakfast.",
+    "expected": "capsule",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-060",
+    "abbreviation": "Cap.",
+    "context": "Clinical advice: Cap. Omeprazole 20 mg OD before breakfast.",
+    "expected": "capsule",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-061",
+    "abbreviation": "Inj.",
+    "context": "Inj. Ceftriaxone 1 g IV BD given.",
+    "expected": "injection",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-062",
+    "abbreviation": "Inj.",
+    "context": "Discharge summary: Inj. Ceftriaxone 1 g IV BD given.",
+    "expected": "injection",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-063",
+    "abbreviation": "Inj.",
+    "context": "inj. ceftriaxone 1 g iv bd given.",
+    "expected": "injection",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-064",
+    "abbreviation": "Inj.",
+    "context": "Note — Inj. Ceftriaxone 1 g IV BD given.",
+    "expected": "injection",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-065",
+    "abbreviation": "Inj.",
+    "context": "Clinical advice: Inj. Ceftriaxone 1 g IV BD given.",
+    "expected": "injection",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-066",
+    "abbreviation": "Syp.",
+    "context": "Syp. Cetirizine 5 ml HS if needed.",
+    "expected": "syrup",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-067",
+    "abbreviation": "Syp.",
+    "context": "Discharge summary: Syp. Cetirizine 5 ml HS if needed.",
+    "expected": "syrup",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-068",
+    "abbreviation": "Syp.",
+    "context": "syp. cetirizine 5 ml hs if needed.",
+    "expected": "syrup",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-069",
+    "abbreviation": "Syp.",
+    "context": "Note — Syp. Cetirizine 5 ml HS if needed.",
+    "expected": "syrup",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-070",
+    "abbreviation": "Syp.",
+    "context": "Clinical advice: Syp. Cetirizine 5 ml HS if needed.",
+    "expected": "syrup",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-071",
+    "abbreviation": "OPD",
+    "context": "Follow up in OPD after 5 days.",
+    "expected": "outpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-072",
+    "abbreviation": "OPD",
+    "context": "Discharge summary: Follow up in OPD after 5 days.",
+    "expected": "outpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-073",
+    "abbreviation": "OPD",
+    "context": "follow up in opd after 5 days.",
+    "expected": "outpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-074",
+    "abbreviation": "OPD",
+    "context": "Note — Follow up in OPD after 5 days.",
+    "expected": "outpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-075",
+    "abbreviation": "OPD",
+    "context": "Clinical advice: Follow up in OPD after 5 days.",
+    "expected": "outpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-076",
+    "abbreviation": "IPD",
+    "context": "Shifted from emergency to IPD.",
+    "expected": "inpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-077",
+    "abbreviation": "IPD",
+    "context": "Discharge summary: Shifted from emergency to IPD.",
+    "expected": "inpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-078",
+    "abbreviation": "IPD",
+    "context": "shifted from emergency to ipd.",
+    "expected": "inpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-079",
+    "abbreviation": "IPD",
+    "context": "Note — Shifted from emergency to IPD.",
+    "expected": "inpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-080",
+    "abbreviation": "IPD",
+    "context": "Clinical advice: Shifted from emergency to IPD.",
+    "expected": "inpatient department",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-081",
+    "abbreviation": "CBC",
+    "context": "Tests sent: CBC, LFT, RFT.",
+    "expected": "complete blood count",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-082",
+    "abbreviation": "CBC",
+    "context": "Discharge summary: Tests sent: CBC, LFT, RFT.",
+    "expected": "complete blood count",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-083",
+    "abbreviation": "CBC",
+    "context": "tests sent: cbc, lft, rft.",
+    "expected": "complete blood count",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-084",
+    "abbreviation": "CBC",
+    "context": "Note — Tests sent: CBC, LFT, RFT.",
+    "expected": "complete blood count",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-085",
+    "abbreviation": "CBC",
+    "context": "Clinical advice: Tests sent: CBC, LFT, RFT.",
+    "expected": "complete blood count",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-086",
+    "abbreviation": "LFT",
+    "context": "Check LFT and viral markers.",
+    "expected": "liver function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-087",
+    "abbreviation": "LFT",
+    "context": "Discharge summary: Check LFT and viral markers.",
+    "expected": "liver function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-088",
+    "abbreviation": "LFT",
+    "context": "check lft and viral markers.",
+    "expected": "liver function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-089",
+    "abbreviation": "LFT",
+    "context": "Note — Check LFT and viral markers.",
+    "expected": "liver function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-090",
+    "abbreviation": "LFT",
+    "context": "Clinical advice: Check LFT and viral markers.",
+    "expected": "liver function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-091",
+    "abbreviation": "RFT",
+    "context": "Monitor RFT and electrolytes.",
+    "expected": "renal function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-092",
+    "abbreviation": "RFT",
+    "context": "Discharge summary: Monitor RFT and electrolytes.",
+    "expected": "renal function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-093",
+    "abbreviation": "RFT",
+    "context": "monitor rft and electrolytes.",
+    "expected": "renal function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-094",
+    "abbreviation": "RFT",
+    "context": "Note — Monitor RFT and electrolytes.",
+    "expected": "renal function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-095",
+    "abbreviation": "RFT",
+    "context": "Clinical advice: Monitor RFT and electrolytes.",
+    "expected": "renal function test",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-096",
+    "abbreviation": "FBS",
+    "context": "Check FBS and PPBS.",
+    "expected": "fasting blood sugar",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-097",
+    "abbreviation": "FBS",
+    "context": "Discharge summary: Check FBS and PPBS.",
+    "expected": "fasting blood sugar",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-098",
+    "abbreviation": "FBS",
+    "context": "check fbs and ppbs.",
+    "expected": "fasting blood sugar",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-099",
+    "abbreviation": "FBS",
+    "context": "Note — Check FBS and PPBS.",
+    "expected": "fasting blood sugar",
+    "note": "Indian clinical shorthand label"
+  },
+  {
+    "id": "SH-100",
+    "abbreviation": "FBS",
+    "context": "Clinical advice: Check FBS and PPBS.",
+    "expected": "fasting blood sugar",
+    "note": "Indian clinical shorthand label"
+  }
+]
